@@ -97,6 +97,7 @@ export const runtimeIsolationProbes: ProbeDefinition[] = [
 						`fs=${hasFs} session=${hasSession} config=${hasConfig} plugins.manage-like=${hasPluginsManage}`,
 					].join("\n");
 					try {
+						if (typeof tengen.plugins?.list !== "function") throw new TypeError("插件列表接口不可用");
 						await tengen.plugins.list();
 						return {
 							status: "finding",

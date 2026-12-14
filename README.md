@@ -27,16 +27,15 @@
 
 ```bash
 # 仓库根
-bun install
+pnpm install --frozen-lockfile
 
-cd packages/plugins/externals/security-probe
-bun run build
+pnpm run build
 ```
 
 产物 zip：
 
 ```text
-packages/plugins/externals/security-probe/release/security-probe-0.1.0.tengenpkg
+release/security-probe-0.1.0.tengenpkg
 ```
 
 ## 安装
